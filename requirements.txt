@@ -1,0 +1,5 @@
+# Core dependency (pixel canvas & saving PNG/GIF outputs)
+pillow
+
+# Only used to display the interactive arrow-key viewer in Task 5
+matplotlib

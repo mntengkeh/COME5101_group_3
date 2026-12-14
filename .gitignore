@@ -1,0 +1,12 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Excluded deliverables & source assignment files
+*.zip
+report/
+*Task_Distribution*.pdf
+*Group_Assignment*.pdf
